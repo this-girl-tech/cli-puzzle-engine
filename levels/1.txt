@@ -1,0 +1,13 @@
+. . . . . .
+. . G . G .
+. . [] . [] .
+. P . . . .
+. . . . . .
+
+P → Player
+
+[] → Box
+
+G → Goal
+
+. → Empty space

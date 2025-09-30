@@ -1,0 +1,48 @@
+# 🧩 Sokoban CLI Puzzle Game
+
+A command-line Sokoban puzzle game written in Python.  
+Push boxes (`[]`) onto goals (`G`) using simple commands **or** write scripts with loops to automate solutions.
+
+---
+
+## ✨ Features
+- 🎮 **Two play modes**  
+  - Manual play (`move up`, `move left`, etc.)  
+  - Script mode with loops (`repeat 3 { move right }`)  
+
+- 📦 **Level system**  
+  - Levels stored in `levels/level1.txt`, `level2.txt`, …  
+  - Automatic progression when you solve one  
+
+- ⚡ **Error handling & game over**  
+  - Can't push boxes off the grid  
+  - Out-of-moves = Game Over  
+
+- 🔄 **Extensible**  
+  - Just drop a new `level3.txt` into the `levels/` folder and play!  
+
+---
+
+## 🖥️ How to Play
+
+1. Clone the repo:
+   ```bash
+   git clone https://github.com/YOUR_USERNAME/sokoban-cli.git
+   cd sokoban-cli
+
+
+🕹️ Example Gameplay
+
+Manual Mode
+
+move up
+move right
+move down
+
+
+Script Mode
+
+repeat 3 {
+  move right
+}
+move down
